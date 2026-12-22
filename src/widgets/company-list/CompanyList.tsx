@@ -7,12 +7,15 @@ import {
   PaginationEllipsis,
   PaginationNext,
 } from "@/components/ui/pagination";
+import { CompanyCard } from "@/src/shared/CompanyCard";
+
+import styles from "./CompanyList.module.css"
 
 function CompanyList() {
   return (
     <div className="container mx-auto p-4">
-        <div>
-            ListItem
+        <div className={styles.cardList}>
+            <CompanyCard/>
         </div>
 
       <div>

@@ -1,0 +1,9 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 24px;
+    padding: 24px 12px;
+    background-color: #fff;
+}

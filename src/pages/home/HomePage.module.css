@@ -1,0 +1,13 @@
+.homeContainer {
+    position: relative;
+    background-color: #f5e503;
+    padding: 24px;
+}
+
+.homeTitle {
+    display: grid;
+    gap: 12px;
+    padding: 24px;
+    justify-content: center;
+    align-items: center;
+}

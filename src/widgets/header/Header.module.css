@@ -1,0 +1,6 @@
+.header {
+    padding: 12px 24px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}

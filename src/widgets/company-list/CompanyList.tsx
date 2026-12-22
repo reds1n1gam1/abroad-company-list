@@ -10,7 +10,12 @@ import {
 
 function CompanyList() {
   return (
-    <div>
+    <div className="container mx-auto p-4">
+        <div>
+            ListItem
+        </div>
+
+      <div>
       <Pagination>
         <PaginationContent>
           <PaginationItem>
@@ -35,6 +40,7 @@ function CompanyList() {
           </PaginationItem>
         </PaginationContent>
       </Pagination>
+        </div>  
     </div>
   );
 }

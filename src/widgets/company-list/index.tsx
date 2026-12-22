@@ -1,3 +1,3 @@
-import CompanyList from "./CompayList";
+import CompanyList from "./CompanyList";
 
 export {CompanyList}

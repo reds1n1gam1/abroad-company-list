@@ -1,6 +1,7 @@
 import { Separator } from "@/components/ui/separator";
 import styles from "./HomePage.module.css";
 import { FilterBlock } from "@/src/widgets/filter-block";
+import { CompanyList } from "@/src/widgets/company-list";
 
 export default function HomePage() {
   return (
@@ -15,6 +16,8 @@ export default function HomePage() {
       </div>
 
       <FilterBlock />
+
+      <CompanyList/>
     </div>
   );
 }

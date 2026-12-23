@@ -1,9 +1,10 @@
 export interface Company {
-  id: number;
+  id: string;
   name: string;
   description: string;
-  link?: string;
+  careersUrl?: string;
   technologies: string[];
+  website: string;
   logo?: string;
 
   countries: string[];

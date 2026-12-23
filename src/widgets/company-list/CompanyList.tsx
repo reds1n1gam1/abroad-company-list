@@ -7,7 +7,7 @@ import {
   PaginationEllipsis,
   PaginationNext,
 } from "@/components/ui/pagination";
-import { CompanyCard } from "@/src/shared/CompanyCard";
+import { CompanyCard } from "@/src/entities/company/ui";
 
 import styles from "./CompanyList.module.css"
 

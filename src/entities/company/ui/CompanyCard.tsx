@@ -1,17 +1,27 @@
-import { Button } from "@/components/ui/button";
-import styles from "./CompanyCard.module.css"
+import { Button, buttonVariants } from "@/components/ui/button";
+import styles from "./CompanyCard.module.css";
 
-function CompanyCard() {
-    return ( <div className={styles.card}>
-        <p className="text-4xl uppercase font-700">Company name</p>
+import { Company } from "../model//company.types";
 
-        <p>Location: USA</p>
+function CompanyCard({ company }: { company: Company }) {
+  return (
+    <div className={styles.card}>
+      <p className="text-4xl uppercase font-700">{company.name}</p>
 
-        <p>Field of work: IT</p>
+      <p>Location: {company.countries.join(" ")}</p>
 
-        <Button>Open careers page</Button>
+      <p>Description: {company.description}</p>
 
-    </div> );
+      <a
+        href={company.careersUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={buttonVariants({ variant: "default" })}
+      >
+        View careers
+      </a>
+    </div>
+  );
 }
 
 export default CompanyCard;

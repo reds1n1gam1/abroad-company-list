@@ -14,10 +14,12 @@ import styles from "./CompanyList.module.css";
 import { companies } from "../../entities/company/index";
 
 function CompanyList() {
-  const companiesList = companies.map((company) => <CompanyCard company={company} />);
+  const companiesList = companies.map((company) => (
+    <CompanyCard key={company.id} company={company} />
+  ));
 
   return (
-    <div className="container mx-auto p-4">
+    <div className="container mx-auto p-4 grid gap-6">
       <div className={styles.cardList}>{companiesList}</div>
 
       <div>

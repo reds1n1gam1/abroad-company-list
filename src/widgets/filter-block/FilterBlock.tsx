@@ -5,6 +5,7 @@ import {
   DropdownMenuItem,
   DropdownMenuSeparator,
 } from "@/components/ui/dropdown-menu";
+import { IndustryFilter, LocationFilter } from "@/src/features/filter";
 import { Search } from "@/src/features/search";
 import { Button } from "@base-ui/react";
 import {
@@ -25,51 +26,9 @@ function FilterBlock({ searchQuery, setSearchQuery }: FilterBlockProps) {
       <div className="grid w-full gap-6 grid-cols-3">
         <Search value={searchQuery} onChange={setSearchQuery} />
 
-        <DropdownMenu>
-          <DropdownMenuTrigger render={<Button>Location</Button>} />
-          <DropdownMenuContent>
-            <DropdownMenuItem>
-              <IconUser />
-              Profile
-            </DropdownMenuItem>
-            <DropdownMenuItem>
-              <IconCreditCard />
-              Billing
-            </DropdownMenuItem>
-            <DropdownMenuItem>
-              <IconSettings />
-              Settings
-            </DropdownMenuItem>
-            <DropdownMenuSeparator />
-            <DropdownMenuItem variant="destructive">
-              <IconLogout />
-              Log out
-            </DropdownMenuItem>
-          </DropdownMenuContent>
-        </DropdownMenu>
+        <LocationFilter />
 
-        <DropdownMenu>
-          <DropdownMenuTrigger render={<Button>Industry</Button>} />
-          <DropdownMenuContent>
-            <DropdownMenuItem>
-              <IconUser />
-              Profile
-            </DropdownMenuItem>
-            <DropdownMenuItem>
-              <IconCreditCard />
-              Billing
-            </DropdownMenuItem>
-            <DropdownMenuItem>
-              <IconSettings />
-              Settings
-            </DropdownMenuItem>
-            <DropdownMenuSeparator />
-            <DropdownMenuItem variant="destructive">
-              <IconLogout />
-              Log out
-            </DropdownMenuItem>
-          </DropdownMenuContent>
-        </DropdownMenu>
+        <IndustryFilter />
       </div>
     </div>
   );

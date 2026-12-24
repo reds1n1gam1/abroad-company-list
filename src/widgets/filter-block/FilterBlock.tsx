@@ -5,30 +5,25 @@ import {
   DropdownMenuItem,
   DropdownMenuSeparator,
 } from "@/components/ui/dropdown-menu";
-import {
-  InputGroup,
-  InputGroupInput,
-  InputGroupAddon,
-} from "@/components/ui/input-group";
+import { Search } from "@/src/features/search";
 import { Button } from "@base-ui/react";
 import {
   IconCreditCard,
   IconLogout,
-  IconSearch,
   IconSettings,
   IconUser,
 } from "@tabler/icons-react";
 
-function FilterBlock() {
+interface FilterBlockProps {
+  searchQuery: string;
+  setSearchQuery: (value: string) => void;
+}
+
+function FilterBlock({ searchQuery, setSearchQuery }: FilterBlockProps) {
   return (
     <div className="container mx-auto p-4">
-      <div className="grid w-full gap-6 grid-cols-4">
-        <InputGroup className="bg-white">
-          <InputGroupInput placeholder="Search..." />
-          <InputGroupAddon>
-            <IconSearch />
-          </InputGroupAddon>
-        </InputGroup>
+      <div className="grid w-full gap-6 grid-cols-3">
+        <Search value={searchQuery} onChange={setSearchQuery} />
 
         <DropdownMenu>
           <DropdownMenuTrigger render={<Button>Location</Button>} />
@@ -75,8 +70,6 @@ function FilterBlock() {
             </DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>
-
-        <Button>Search</Button>
       </div>
     </div>
   );

@@ -3,7 +3,14 @@
     flex-direction: column;
     justify-content: start;
     align-items: start;
-    gap: 24px;
-    padding: 24px 12px;
+    gap: 64px;
+    padding: 48px 24px;
     background-color: #fff;
+}
+
+.careersPage {
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
 }

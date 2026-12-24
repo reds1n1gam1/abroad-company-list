@@ -22,7 +22,7 @@ interface FilterBlockProps {
 function FilterBlock({ searchQuery, setSearchQuery }: FilterBlockProps) {
   return (
     <div className="container mx-auto p-4">
-      <div className="grid w-full gap-6 grid-cols-4">
+      <div className="grid w-full gap-6 grid-cols-3">
         <Search value={searchQuery} onChange={setSearchQuery} />
 
         <DropdownMenu>
@@ -70,8 +70,6 @@ function FilterBlock({ searchQuery, setSearchQuery }: FilterBlockProps) {
             </DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>
-
-        <Button>Search</Button>
       </div>
     </div>
   );

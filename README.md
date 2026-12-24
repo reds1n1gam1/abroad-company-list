@@ -23,8 +23,8 @@ Next.js and scalable frontend architecture.
 ### MVP — Company Directory
 
 - [ ] Responsive layout
-- [ ] Company catalog
-- [ ] Company cards
+- [x] Company catalog
+- [x] Company cards
 - [ ] Company search
 - [ ] Filter by country
 - [ ] Filter by industry

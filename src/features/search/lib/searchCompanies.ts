@@ -11,6 +11,6 @@ export function searchCompanies(
   }
 
   return companies.filter(({ name }) => {
-    return name.includes(normalizeQuery);
+    return name.toLowerCase().includes(normalizeQuery);
   });
 }

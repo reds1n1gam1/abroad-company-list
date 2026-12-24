@@ -10,6 +10,7 @@ import {
   InputGroupInput,
   InputGroupAddon,
 } from "@/components/ui/input-group";
+import { Search } from "@/src/features/search";
 import { Button } from "@base-ui/react";
 import {
   IconCreditCard,
@@ -23,12 +24,7 @@ function FilterBlock() {
   return (
     <div className="container mx-auto p-4">
       <div className="grid w-full gap-6 grid-cols-4">
-        <InputGroup className="bg-white">
-          <InputGroupInput placeholder="Search..." />
-          <InputGroupAddon>
-            <IconSearch />
-          </InputGroupAddon>
-        </InputGroup>
+        <Search/>
 
         <DropdownMenu>
           <DropdownMenuTrigger render={<Button>Location</Button>} />

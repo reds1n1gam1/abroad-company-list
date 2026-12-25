@@ -35,7 +35,11 @@ export default function HomePage() {
         <Separator className="bg-black" />
       </div>
 
-      <FilterBlock searchQuery={searchQuery} setSearchQuery={setSeachQuery} />
+      <FilterBlock
+        searchQuery={searchQuery}
+        setSearchQuery={setSeachQuery}
+        setFilters={setFilters}
+      />
 
       <CompanyList companies={sortedCompanies} />
     </div>

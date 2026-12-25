@@ -9,9 +9,17 @@ import {
 } from "@/components/ui/select";
 import { INDUSTRIES } from "@/src/shared/config/industries";
 
-function IndustryFilter() {
+type Industry = (typeof INDUSTRIES)[number]['value']
+
+interface IndustryFilterProps {
+  onChange: (
+    value: Industry | null
+  ) => void;
+}
+
+function IndustryFilter({ onChange }: IndustryFilterProps) {
   return (
-    <Select items={INDUSTRIES}>
+    <Select items={INDUSTRIES} onValueChange={onChange}>
       <SelectTrigger className="w-full bg-white">
         <SelectValue />
       </SelectTrigger>

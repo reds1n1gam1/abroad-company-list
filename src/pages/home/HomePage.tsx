@@ -7,11 +7,22 @@ import { CompanyList } from "@/src/widgets/company-list";
 import { companies } from "@/src/entities/company";
 import { useState } from "react";
 import { searchCompanies } from "@/src/features/search/lib/searchCompanies";
+import { DEFAULT_FILTERS } from "@/src/features/filter/config/defaultFilters";
+import { CompanyFiltersState } from "@/src/features/filter/model/filter.types";
+import { CompanySortBy } from "@/src/features/sort/model/sort.types";
+import { filterCompanies } from "@/src/features/filter/lib/filterCompanies";
+import { sortCompanies } from "@/src/features/sort/lib/sortCompanies";
 
 export default function HomePage() {
   const [searchQuery, setSeachQuery] = useState("");
 
-  const filteredCompanies = searchCompanies(companies, searchQuery);
+  const [filters, setFilters] = useState<CompanyFiltersState>(DEFAULT_FILTERS);
+
+  const [sortBy, setSortBy] = useState<CompanySortBy>("name-asc");
+
+  const searchedCompanies = searchCompanies(companies, searchQuery);
+  const filteredCompanies = filterCompanies(searchedCompanies, filters);
+  const sortedCompanies = sortCompanies(filteredCompanies, sortBy);
 
   return (
     <div className={styles.homeContainer + " container-fluid"}>
@@ -26,7 +37,7 @@ export default function HomePage() {
 
       <FilterBlock searchQuery={searchQuery} setSearchQuery={setSeachQuery} />
 
-      <CompanyList companies={filteredCompanies} />
+      <CompanyList companies={sortedCompanies} />
     </div>
   );
 }

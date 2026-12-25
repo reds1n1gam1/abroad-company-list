@@ -7,7 +7,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { INDUSTRIES } from "@/src/entities/company/config/industries";
+import { INDUSTRIES } from "@/src/shared/config/industries";
 
 function IndustryFilter() {
   return (

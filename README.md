@@ -25,13 +25,13 @@ Next.js and scalable frontend architecture.
 - [ ] Responsive layout
 - [x] Company catalog
 - [x] Company cards
-- [ ] Company search
+- [x] Company search
 - [ ] Filter by country
 - [ ] Filter by industry
 - [ ] Filter by technology
 - [ ] Sorting
-- [ ] Direct links to career pages
-- [ ] Static company dataset
+- [x] Direct links to career pages
+- [x] Static company dataset
 - [ ] Localization (EN / RU)
 
 ### V1.1 — Advanced Filtering
